@@ -1,0 +1,8 @@
+{
+  "_resourceType": "project",
+  "name": "Square Meal",
+  "author": "Nitrome (original game)",
+  "notes": "Native Game Boy Color adaptation. Gameplay and rendering live in plugins/squaremeal/engine.",
+  "_version": "4.2.0",
+  "_release": "10"
+}
